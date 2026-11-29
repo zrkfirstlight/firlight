@@ -1,0 +1,5 @@
+{{ define "head" }}<meta name="robots" content="noindex, nofollow">{{ end }}
+{{ define "main" }}
+<section class="desk-two-col desk-index"><header class="desk-page-heading desk-index-heading"><h1>文章已撤下</h1><p>这篇文章已不再公开展示。</p><nav class="lost-links" aria-label="继续浏览"><a href="{{ .Site.Home.RelPermalink }}">返回首页 →</a><a href="{{ "search/" | relURL }}">去搜索 →</a></nav></header></section>
+{{ partial "footer/footer" . }}
+{{ end }}
